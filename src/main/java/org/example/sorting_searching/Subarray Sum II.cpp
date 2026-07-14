@@ -24,10 +24,17 @@ ll solve(vector<ll>& arr, ll X, ll N)
 
 int main()
 {
-    // Sample Input
-    ll N = 5, X = 3;
-    vector<ll> arr = { 1, 1, 1, -1, 1 };
+     ll n,a,b;
+     cin>>n>>a;
+   vector<ll> v;
+                for(int i=0;i<n;i++)
+             {
+                  cin>>b;
+                       v.push_back(b);
+                  }
 
-    cout << solve(arr, X, N);
+
+
+    cout << solve(v, a, n);
     return 0;
 }
